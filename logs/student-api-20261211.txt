@@ -1,0 +1,94 @@
+2026-12-11 21:46:52.964 +05:30 [INF] Now listening on: https://localhost:7168
+2026-12-11 21:46:53.058 +05:30 [INF] Now listening on: http://localhost:5147
+2026-12-11 21:46:53.948 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 21:46:53.952 +05:30 [INF] Hosting environment: Development
+2026-12-11 21:46:53.956 +05:30 [INF] Content root path: C:\Users\hp\source\repos\StudentLoggingAPI
+2026-12-11 22:05:19.667 +05:30 [INF] Now listening on: https://localhost:7168
+2026-12-11 22:05:19.789 +05:30 [INF] Now listening on: http://localhost:5147
+2026-12-11 22:05:20.575 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 22:05:20.580 +05:30 [INF] Hosting environment: Development
+2026-12-11 22:05:20.582 +05:30 [INF] Content root path: C:\Users\hp\source\repos\StudentLoggingAPI
+2026-12-11 22:07:38.482 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger - null null
+2026-12-11 22:07:41.500 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger - 301 0 null 3177.3098ms
+2026-12-11 22:07:41.546 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/index.html - null null
+2026-12-11 22:07:42.172 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/index.html - 200 null text/html;charset=utf-8 626.3131ms
+2026-12-11 22:07:42.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/index.css - null null
+2026-12-11 22:07:42.241 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/swagger-ui.css - null null
+2026-12-11 22:07:42.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-11 22:07:42.276 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/index.js - null null
+2026-12-11 22:07:42.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/swagger-ui-bundle.js - null null
+2026-12-11 22:07:42.511 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/index.js - 200 null application/javascript;charset=utf-8 246.329ms
+2026-12-11 22:07:42.368 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/_vs/browserLink - null null
+2026-12-11 22:07:42.532 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/index.css - 200 152 text/css 280.3233ms
+2026-12-11 22:07:42.590 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/swagger-ui-standalone-preset.js - 200 81592 text/javascript 338.3116ms
+2026-12-11 22:07:42.597 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/swagger-ui.css - 200 27151 text/css 349.9143ms
+2026-12-11 22:07:42.674 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/swagger-ui-bundle.js - 200 436518 text/javascript 422.9285ms
+2026-12-11 22:07:43.172 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/ - null null
+2026-12-11 22:07:43.353 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/ - 404 0 null 181.1677ms
+2026-12-11 22:07:43.389 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/, Response status code: 404
+2026-12-11 22:07:43.402 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/favicon.ico - null null
+2026-12-11 22:07:43.430 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/favicon.ico - 404 0 null 27.1379ms
+2026-12-11 22:07:43.461 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1125.3671ms
+2026-12-11 22:07:43.486 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/favicon.ico, Response status code: 404
+2026-12-11 22:07:43.659 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/v1/swagger.json - null null
+2026-12-11 22:07:43.701 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 42.619ms
+2026-12-11 22:07:43.766 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/swagger/favicon-32x32.png - null null
+2026-12-11 22:07:43.938 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/swagger/favicon-32x32.png - 200 628 image/png 172.0073ms
+2026-12-11 22:07:54.180 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/api/Students/1 - null null
+2026-12-11 22:07:54.223 +05:30 [INF] Executing endpoint 'StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI)'
+2026-12-11 22:07:54.378 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudent(Int32) on controller StudentLoggingAPI.Controllers.StudentsController (StudentLoggingAPI).
+2026-12-11 22:07:54.456 +05:30 [INF] Student with ID 1 was retrieved successfully
+2026-12-11 22:07:54.498 +05:30 [INF] Executing OkObjectResult, writing value of type 'StudentLoggingAPI.Models.Student'.
+2026-12-11 22:07:54.543 +05:30 [INF] Executed action StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI) in 147.9939ms
+2026-12-11 22:07:54.549 +05:30 [INF] Executed endpoint 'StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI)'
+2026-12-11 22:07:54.552 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/api/Students/1 - 200 null application/json; charset=utf-8 373.8396ms
+2026-12-11 22:08:03.236 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/WeatherForecast - null null
+2026-12-11 22:08:03.265 +05:30 [INF] Executing endpoint 'StudentLoggingAPI.Controllers.WeatherForecastController.Get (StudentLoggingAPI)'
+2026-12-11 22:08:03.275 +05:30 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[StudentLoggingAPI.WeatherForecast] Get() on controller StudentLoggingAPI.Controllers.WeatherForecastController (StudentLoggingAPI).
+2026-12-11 22:08:03.298 +05:30 [INF] Executing ObjectResult, writing value of type 'StudentLoggingAPI.WeatherForecast[]'.
+2026-12-11 22:08:03.382 +05:30 [INF] Executed action StudentLoggingAPI.Controllers.WeatherForecastController.Get (StudentLoggingAPI) in 103.2691ms
+2026-12-11 22:08:03.395 +05:30 [INF] Executed endpoint 'StudentLoggingAPI.Controllers.WeatherForecastController.Get (StudentLoggingAPI)'
+2026-12-11 22:08:03.399 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/WeatherForecast - 200 null application/json; charset=utf-8 174.2734ms
+2026-12-11 22:08:04.664 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/WeatherForecast - null null
+2026-12-11 22:08:04.675 +05:30 [INF] Executing endpoint 'StudentLoggingAPI.Controllers.WeatherForecastController.Get (StudentLoggingAPI)'
+2026-12-11 22:08:04.680 +05:30 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[StudentLoggingAPI.WeatherForecast] Get() on controller StudentLoggingAPI.Controllers.WeatherForecastController (StudentLoggingAPI).
+2026-12-11 22:08:04.706 +05:30 [INF] Executing ObjectResult, writing value of type 'StudentLoggingAPI.WeatherForecast[]'.
+2026-12-11 22:08:04.715 +05:30 [INF] Executed action StudentLoggingAPI.Controllers.WeatherForecastController.Get (StudentLoggingAPI) in 9.8296ms
+2026-12-11 22:08:04.718 +05:30 [INF] Executed endpoint 'StudentLoggingAPI.Controllers.WeatherForecastController.Get (StudentLoggingAPI)'
+2026-12-11 22:08:04.721 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/WeatherForecast - 200 null application/json; charset=utf-8 57.2547ms
+2026-12-11 22:09:17.165 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/ - null null
+2026-12-11 22:09:17.193 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/ - 404 0 null 28.2015ms
+2026-12-11 22:09:17.202 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/, Response status code: 404
+2026-12-11 22:09:17.208 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/favicon.ico - null null
+2026-12-11 22:09:17.215 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/favicon.ico - 404 0 null 7.3423ms
+2026-12-11 22:09:17.285 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/favicon.ico, Response status code: 404
+2026-12-11 22:09:29.857 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/ - null null
+2026-12-11 22:09:29.877 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/ - 404 0 null 19.5118ms
+2026-12-11 22:09:29.886 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/, Response status code: 404
+2026-12-11 22:09:29.890 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/favicon.ico - null null
+2026-12-11 22:09:29.905 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/favicon.ico - 404 0 null 15.0264ms
+2026-12-11 22:09:29.984 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/favicon.ico, Response status code: 404
+2026-12-11 22:09:33.757 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/api/Students/10 - null null
+2026-12-11 22:09:33.764 +05:30 [INF] Executing endpoint 'StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI)'
+2026-12-11 22:09:33.776 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudent(Int32) on controller StudentLoggingAPI.Controllers.StudentsController (StudentLoggingAPI).
+2026-12-11 22:09:33.795 +05:30 [WRN] Student with ID 10 was not found
+2026-12-11 22:09:33.837 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-11 22:09:33.845 +05:30 [INF] Executed action StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI) in 56.7783ms
+2026-12-11 22:09:33.854 +05:30 [INF] Executed endpoint 'StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI)'
+2026-12-11 22:09:33.860 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/api/Students/10 - 404 null text/plain; charset=utf-8 103.1788ms
+2026-12-11 22:10:00.859 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/ - null null
+2026-12-11 22:10:00.882 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/ - 404 0 null 22.7839ms
+2026-12-11 22:10:00.895 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/, Response status code: 404
+2026-12-11 22:10:00.900 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7168/favicon.ico - null null
+2026-12-11 22:10:00.910 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7168/favicon.ico - 404 0 null 9.0392ms
+2026-12-11 22:10:01.033 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7168/favicon.ico, Response status code: 404
+2026-12-11 22:10:07.046 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7168/api/Students/999 - null null
+2026-12-11 22:10:07.073 +05:30 [INF] Executing endpoint 'StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI)'
+2026-12-11 22:10:07.076 +05:30 [INF] Route matched with {action = "GetStudent", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudent(Int32) on controller StudentLoggingAPI.Controllers.StudentsController (StudentLoggingAPI).
+2026-12-11 22:10:07.249 +05:30 [ERR] An unexpected error occurred while retrieving student ID 999
+System.InvalidOperationException: Simulated unexpected error.
+   at StudentLoggingAPI.Controllers.StudentsController.GetStudent(Int32 id) in C:\Users\hp\source\repos\StudentLoggingAPI\Controllers\StudentsController.cs:line 33
+2026-12-11 22:10:07.478 +05:30 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-11 22:10:07.482 +05:30 [INF] Executed action StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI) in 400.5353ms
+2026-12-11 22:10:07.490 +05:30 [INF] Executed endpoint 'StudentLoggingAPI.Controllers.StudentsController.GetStudent (StudentLoggingAPI)'
+2026-12-11 22:10:07.495 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7168/api/Students/999 - 500 null text/plain; charset=utf-8 455.0031ms
